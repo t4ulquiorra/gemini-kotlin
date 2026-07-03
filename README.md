@@ -1,6 +1,6 @@
 # OpenAI API client for Kotlin (fixed for using Gemini API)
 
-[![Maven Central](https://img.shields.io/maven-central/v/org.simpmusic.gemini-kotlin/openai-client?color=blue&label=Download)](https://central.sonatype.com/namespace/org.simpmusic.gemini-kotlin) [![License](https://img.shields.io/github/license/maxrave-dev/gemini-kotlin?color=yellow)](LICENSE.md) [![Documentation](https://img.shields.io/badge/docs-api-a97bff.svg?logo=kotlin)](https://mouaad.aallam.com/openai-kotlin/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.xevrae.gemini-kotlin/openai-client?color=blue&label=Download)](https://central.sonatype.com/namespace/org.xevrae.gemini-kotlin) [![License](https://img.shields.io/github/license/t4ulquiorra/gemini-kotlin?color=yellow)](LICENSE.md) [![Documentation](https://img.shields.io/badge/docs-api-a97bff.svg?logo=kotlin)](https://mouaad.aallam.com/openai-kotlin/)
 
 Kotlin client for [OpenAI's API](https://beta.openai.com/docs/api-reference) with multiplatform and coroutines capabilities, which fixed all errors when using Gemini API.
 
@@ -16,10 +16,10 @@ repositories {
 }
 
 dependencies {
-    implementation "org.simpmusic.gemini-kotlin:openai-client:<latest-version>"
+    implementation "org.xevrae.gemini-kotlin:openai-client:<latest-version>"
 }
 ```
 
 2. Choose and add to your dependencies one of [Ktor's engines](https://ktor.io/docs/http-client-engines.html).
 
-### Everything is the same with [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin). Only changing the namespace of the dependencies to `org.simpmusic.gemini-kotlin`and and fixing this issue [Error when using Gemini OpenAI API · Issue #412 · aallam/openai-kotlin](https://github.com/aallam/openai-kotlin/issues/412)
+### Everything is the same with [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin). Only changing the namespace of the dependencies to `org.xevrae.gemini-kotlin`and and fixing this issue [Error when using Gemini OpenAI API · Issue #412 · aallam/openai-kotlin](https://github.com/aallam/openai-kotlin/issues/412)
